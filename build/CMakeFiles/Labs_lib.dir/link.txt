@@ -1,0 +1,2 @@
+/usr/bin/ar qc libLabs_lib.a CMakeFiles/Labs_lib.dir/src/fixed_block_memory_resource.cpp.o
+/usr/bin/ranlib libLabs_lib.a

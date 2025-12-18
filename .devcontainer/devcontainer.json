@@ -1,0 +1,12 @@
+{
+    "name": "C++ MAI Lecture Examples",
+    "dockerFile": "Dockerfile",
+    "context": "..",
+    "appPort": [],
+    "extensions": [
+        "customizations/vscode/extensions"
+    ],
+    "settings": {
+        "terminal.integrated.shell.linux": "/bin/bash"
+    }
+}

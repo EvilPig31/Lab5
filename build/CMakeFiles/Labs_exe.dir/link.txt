@@ -1,0 +1,1 @@
+/usr/local/bin/c++ CMakeFiles/Labs_exe.dir/src/demo.cpp.o -o Labs_exe  libLabs_lib.a 
